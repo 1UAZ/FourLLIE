@@ -1,0 +1,4 @@
+model,sample,baseline_RGB_PSNR_dB,output_RGB_PSNR_dB,median_forward_ms
+FourLLIE,astronaut,7.12,19.18,266.9
+FourLLIE,chelsea,8.46,23.98,284.9
+FourLLIE,coffee,8.42,21.21,288.0
